@@ -1,0 +1,138 @@
+# Module I against your words
+
+Each of your 92 turns in the chat is checked below against the page as it now stands, then each message you sent after the first build. Step names refer to the question the reader sees. Parts are numbered as on the page.
+
+Verdicts: **met**; **met, changed** (met in a different way from the chat, for the reason given); **n/a** (no demand on the course); **open** (not done).
+
+## The chat, round one
+
+| # | You said | Where the module answers it | Verdict |
+|---|---|---|---|
+| 0 | "step by step where you ask me things, you explain something, then you ask me something to make sure that we are ready to move on" | Every step shows one idea and ends in one question or task. There are 71 steps, and 54 of them are questions marked right or wrong at once. | met |
+| 0 | "most direct, most practical, but at the same time theoretically honest" | Proofs use only agreements stated beforehand. Claims used before they are proved are recorded as owed, and both are proved in Part 9. | met |
+| 0 | "no formal mathematics education at all" | Nothing presumes schooling. Dots come first, then lines for unchosen numbers, then symbols, and every term is defined before it is used. | met |
+| 0 | "we're going to do this all on audio" | Audio was how the chat was held. The page keeps every question and reply on screen instead (see 34). | n/a |
+| 1 | "Numbers." | Whole numbers throughout. | met |
+| 2 | The pattern: same kind gives even, different kinds give odd | The module opens with the reader finding this pattern in the two-number drawing, before anything is stated. | met |
+| 3–4 | "What makes it even is that it is composite" | Part 2's first question offers that test. The reply shows it fails on 2 and on 9 = 3 × 3, and gives the word composite. | met |
+| 5 | "even are always factor of two" | Part 2 asks which way round it is, "2 is a factor of every even number" or "every even number is a factor of 2", and the reply explains the direction. | met |
+| 6 | "for odd numbers it can have infinitely many factors" | The chat answered by defining odd by what it has rather than by what it lacks. Part 2 does the same ("pairs, with one left over"). The misreading itself is not offered as an option. | met, changed |
+| 7 | "You have a leftover." | Part 2: "When the dots of a number do not all form pairs, how many are left over?" The answer is always one. | met |
+| 8 | "you say 2a plus 2b. Is that it?" | Letters arrive only in Part 4, each first as a line of unspecified length that the reader drags. | met |
+| 9 | "the same as two a plus b" | The walk in Part 5: the line 2 × a + 2 × b = 2 × (a + b), justified by the common factor agreement. | met |
+| 10 | "whatever number a or b is a factor of two" | Part 4: two times a is "an even number, but no even number in particular". The two in front does the work, whatever a is. | met |
+| 11 | "Say it again." | Questions and replies stay on screen. | met |
+| 12–13 | The 7 and 4 example | In Part 1 the reader tries any pair in the drawing. | met |
+| 14 | "Oh," | — | n/a |
+| 15 | "what is a factor of what here? Like, let's make that language clear." | Part 2 defines factor with framed letters and the columns drawing, then asks the direction question. | met |
+| 16 | "two clauses that say exactly the same thing" | Part 5: "It is natural to object that nothing has happened". Then 91 dots are rearranged as 7 × 13. | met |
+| 17 | "this whole proof relies on non-proof… it's fake" | After the first reason, a note says it rests on facts too plain to have been said, and that Part 3 states them. Part 3 asks where the chain of reasons stops. | met |
+| 18–19 | "give me the axiom… if we can agree that this is true, then I can give you this proof" | Part 3 puts three agreements on the table before any proof, and each is accepted or accepted for now. Every later agreement is accepted before the proof that uses it. | met |
+| 20 | "Repeat them again." | The foundations sheet in the bar lists every agreement and definition at all times. | met |
+| 21 | "now, this sounds like a proof" | Part 5: the reader names the justification of each line. "Every step rests on a definition or an agreement, and on nothing else." | met |
+| 22 | "the simple grounding problem… that's just something we need to live with" | Part 3 treats "Nowhere, so nothing can be proved" as a serious worry and answers it with agreement. "Accept for now" keeps doubt on record, and the close shows what falls with each agreement. | met |
+| 23 | "if you put a decimal inside there, now all of this stops making sense" | Part 5: "If a + b were one and a half, two times it would be three, which is not even." | met |
+| 24 | "2 times a plus 1 uh, inside brackets" | Part 4 now offers 2 × (a + 1) as an answer. The reply: inside the brackets the dot is doubled. | met (added in this pass) |
+| 25–27 | "Exactly." / "you get an even number." / "Yeah, I mean it is" | The chat's answer was "that's the claim, now earn it". Part 5 asks for each step, never for the conclusion alone. | met |
+| 28 | "2 times inside brackets a plus 1 plus inside brackets b plus 1" | Offered in Part 5, with the chat's own check: a = 1 and b = 2 give 10 rather than 8. | met |
+| 29 | "same like last time. But plus 2" | Offered in Part 5: it is the same number, but even asks for nothing outside the brackets. | met |
+| 30 | "you drop the ones" | Part 5: "One of them disappears" is answered with "Pushing the drawings together neither adds nor removes a dot." | met |
+| 31–32 | "Right." / "I'm not sure about this." | Every question has a hint. | met |
+| 33 | "why is two times one better than plus two?" | Part 5 reply: written as 2 × 1, the 2 can be brought inside the brackets, by common factor. | met |
+| 34–35 | "I'm 100% on audio… I don't have pen and paper"; "don't use" double | The same words every time ("two times", "form pairs"), never a synonym. The page keeps the bookkeeping (foundations, methods, owed), so nothing needs writing down. | met |
+| 36 | "two is a factor of all of those three pieces" | Shown by drawing: after the push each line is a, then b, then one dot, so the sum is two equal lines. The common factor agreement is the general form of this step. | met, changed |
+| 37 | "Is the best way you can do is to give a litany of numbers?" | No lists of numbers in the text. Numbers appear in drawings the reader controls. | met |
+| 38, 41 | "you've gone off the rails"; "you just went completely crazy" | The three cases in Part 5 take the same path: the drawing, then the expression, then the definition. No approach changes partway through a proof. | met |
+| 39 | "ask a simple question in the simplest possible way" | Every question is one sentence. The last step of each new case asks only "Is 2 × (a + b + 1) even?" or "Is 2 × (a + b) + 1 odd?". | met |
+| 40 | "I already answered." | No question repeats one already answered. | met |
+| 42 | "instead of using equals, we use doesn't equal" | Part 5 offers "Not until it is shown not to be even". The reply, as in the chat: odd is defined by what the sum is, and that no number is both is proved in Part 7. | met (added in this pass) |
+| 43–44 | "we put a plus one on the 2 times b… on the right side we do same like we did on the first proof, but we add plus 1" | Part 5 now gives even + odd the same steps as odd + odd: what happens to the red dot, which expression, then "Is 2 × (a + b) + 1 odd?". | met (added in this pass) |
+| 45 | "under which field of mathematics this exercise belongs?" | After the proofs, Part 5 names number theory and parity. The arithmetic of remainders is Module III on the course map, and the close points to it. | met |
+| 46 | "this type of annotation… where does this come in?" | Part 5 names algebra, and the distributive law as the common factor agreement. | met |
+| 47 | "the proof that we devised now is only 400 years old, is it?" | Part 4 notes Euclid's lettered lines about 2,300 years ago and Viète's letters in 1591. Part 5 quotes Euclid's proof and notes that the passage is thought to go back to the Pythagoreans. | met (Pythagoreans added in this pass) |
+| 48–49 | "really push the boundary here in how these things are learned" | The reader's assent is part of each proof. Claims used early are owed and later paid. The reader cites each justification, the unchosen number is a line to drag, and the close shows what would fall without each agreement. | met |
+
+## The chat, round two
+
+| # | You said | Where the module answers it | Verdict |
+|---|---|---|---|
+| 50 | "There is no biggest whole number." | Part 6: "Is there a largest whole number?" | met |
+| 51 | "I add one to it." | Part 6: "How can the claim be beaten?" | met |
+| 52 | "Yep." | Part 6: the next number agreement, offered for acceptance. | met |
+| 53 | "Sorry, what is the question?" | Part 6 asks the chat's simpler form: "N is a whole number. Does it have a next number, larger than itself?" | met |
+| 54–55 | "Yes." / "No." | Part 6, then "Is N still the largest whole number?" | met |
+| 56 | "to pretend… it immediately makes it absurd" | Part 6: "Both cannot be true. Which do we give up?" Then the names, proof by contradiction and reductio ad absurdum. | met |
+| 57–58 | "No, of course not." / "We pretend that even and odd can be same." | Part 7: "What should we suppose?" | met |
+| 59 | "Yes." | Part 7: "N is even. Is 2 a factor of N?" | met |
+| 60 | "Yes." | Part 7: "Take that dot away. Is 2 a factor of what remains?" | met |
+| 61 | "Yeah." (to the gap agreement) | The gap fact is proved from common factor rather than assumed, and the agreement accepted is whole and part. | met, changed: one assumption fewer |
+| 62 | "That's odd." | Part 7: "What is the difference between N and N − 1?" | met |
+| 63 | "No." | Part 7: "Can a single dot form a pair?" | met |
+| 64 | "so what's next then?" | Part 8. | n/a |
+| 65 | "prime number is just a subset of whole number" | Offered in Part 8. The reply: a part of an endless collection can come to an end, and the even primes stop at 2. | met |
+| 66 | "it feels like you're making a category error" | The cheap comparison with the numbers below ten is not used. The module uses a kind with no cutoff, the even primes. | met |
+| 67–68 | "Zero." / "One." | Part 8: "How many primes are even?" "None" is answered with: 2 is even and cannot form a rectangle. | met |
+| 69 | "Sorry, what did you ask?" | Questions stay on screen. | met |
+| 70 | "That they will run out." | Part 8: the contradiction is used once, at the end. | met |
+| 71 | "Yeah, of course." | Part 8: "Is every prime on the list a factor of P?" | met |
+| 72 | "It couldn't." | Part 8: "Take any prime on the list. Can it be a factor of P + 1?" | met |
+| 73, 75, 77 | "Say it again." / "What are you asking?" | Statements and questions stay on screen. The prime-factor claim is met first in its simplest case: "Does 2 have a prime factor?" | met |
+| 74 | "Well, two doesn't, right?" | Part 8: "Does 2 have a prime factor?" "Every prime is its own prime factor." | met |
+| 76 | "that's a definition of prime" | Part 8 explains that it is one step past the definition and records it as owed. Part 9 proves it rather than assuming it. | met, changed: proved, not assumed |
+| 78–79 | "you seem to be jumping to the assumption that that number plus one is going to be prime" | Part 8: P + 1 is prime in the first five cases and not in the sixth (30,031 = 59 × 509). | met |
+| 80 | "Yeah, but which prime?" | Part 8: "Which prime is it?" "The argument does not say." The close names this as one of the things Module II takes up. | met |
+| 81 | "None of this mumbo jumbo." | No analogies anywhere in the module. | met |
+| 82 | "By what power do you get to that?" | Part 8: consecutive numbers share no factor greater than one, proved in Part 7, and the hint points there. | met |
+| 83–84 | "we know nothing about it… We know one thing… we've only dealt with oddness and evenness" | Part 8: "That is all we know about P, and it is enough." Then the module starts from even and odd: "If 2 is on the list, P is even. Is P + 1 even or odd?" | met |
+| 85 | "Yeah, of course." | Same question. | met |
+| 86 | "is one a prime number?" | Part 8: "Is 1 prime?", with the reason it is left out. | met |
+| 87–88 | "two is a prime number?" / "three a prime number?" | Part 8: the reader finds numbers whose dots cannot form a rectangle. | met |
+| 89 | "let's agree that the upper bound is three… p will always be even, and therefore p plus 1 will always be odd" | Part 8, the case of 2, then the case of 3. | met |
+| 90 | "all of it is a factor of p" | Part 8. The chat's next question, the next multiple of three after P, is the next step. | met |
+| 91 | "create the whole big thing, including the tree… perfecting the first module. And then once you're done, I can take it in and give you feedback" | The course page has the full tree, and Module I is complete. Your feedback is the step that is still open. | open, yours |
+
+## Your critique of the first build
+
+| You said | Now | Verdict |
+|---|---|---|
+| "all the self-referential nonsense. It keeps talking to one person. This has to be a generic experience" | No sentence is about its author, and none is addressed to one particular reader. "You" appears only in instructions, such as "decide whether you accept the agreement". The only exception is a reader whose saved progress comes from the first version and holds a typed answer: that answer is shown back to them. | met |
+| "sloppy AI slop language… takata" | A scan of the text finds no exclamation marks, no em dashes and no filler words. Every reply opens with its verdict ("Yes.", "No.", "It is not."): checked on all 59 right and 78 wrong replies. | met |
+| "A lot of it needs to be just cut also" | See the length section below. | met |
+| "a compassionate human who cares about the other human's ability to appreciate and understand" | Every wrong answer gets a reason, never a verdict alone. Doubts are treated as reasonable ("The doubt is reasonable, though…"). An agreement can be accepted for now. | met |
+| "when it mentions variables like d… a stylized d, and we should use that everywhere" | Every letter for a number in the module's own text is framed and upright: a, b, d, n, N, P, c, p, and Euclid's A, B and C where the text discusses them. The Euclid quotations keep Heath's printed letters. | met |
+
+## Your message on the first step
+
+| You said | Now | Verdict |
+|---|---|---|
+| "There's no reason to keep the assignment text so small" | Questions and instructions are set at body size. | met |
+| "you take that big statement and you break it down into its smallest parts, and then those are the questions… start with the most basic one, which is: how do we know that the even is so?" | Part 1 takes even + even in three questions. Every later proof is taken the same way, including both cases in Part 5 that the chat took in its own steps. | met |
+| "Whatever I answer, it should immediately tell me if I'm right or wrong" | Each of the 54 questions marks an answer at once, with a tick or a cross and a reply. A wrong option is crossed out and the reader chooses again. Checked by a walk that tried wrong options first, and by reading every reply in the source. | met |
+| "everything should have a hint of some sort" | All 54 questions, 7 drawing tasks, 6 agreements and the justification walk have hints. Only the three continue buttons have none, since they ask nothing. | met |
+| "Let's really just get this first step straight, and then we see about what comes next" | The goal you set afterwards asked for the whole of Module I, so every part now follows the rule. You have not reviewed it yet. | open, yours |
+
+## Your message on the introduction
+
+| You said | Now | Verdict |
+|---|---|---|
+| "separate the overall introduction and the first module start, so the first module start starts as a thing of its own" | The course page holds the introduction and the module index. Module I opens on a page of its own. | met |
+| "we have the index for the modules. So far, we only have one module" | The index shows all eight modules and the branches. Module I can be read; the others are outlined. | met |
+
+## Length
+
+Measured the same way for every version: walk every step, then count the words of prose. Drawings, options, buttons and quotations are not counted.
+
+| Version | Steps | Prose words | Words per step |
+|---|---|---|---|
+| Original | 63 | 5,678 | 90 |
+| First rewrite | 55 | 3,186 | 58 |
+| Before this pass | 69 | 3,374 | 49 |
+| Now | 71 | 3,227 | 45 |
+
+This pass added the even + odd steps and still cut 147 words, about 4%. The whole cut since the original is 43%, and each step now carries half the words it did. The course page went from 250 words to 240.
+
+## Still open
+
+- Your review of Module I.
+- The original artifact is untouched. Replacing it with this version needs your go-ahead.
+- Modules II to VIII exist only as outlines on the course map.
