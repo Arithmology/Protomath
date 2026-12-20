@@ -136,3 +136,41 @@ This pass added the even + odd steps and still cut 147 words, about 4%. The whol
 - Your review of Module I.
 - The original artifact is untouched. Replacing it with this version needs your go-ahead.
 - Modules II to VIII exist only as outlines on the course map.
+
+### Modules E, D and H against your words
+
+#### Your message on working module by module
+
+On 20 December 2026: "You can go on and work module by module… complete one module and then move on to the next module… always keep looking backwards so that you satisfy the criteria we have for a module and how information is presented".
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | After C, the reading order goes on with E, D and H, and all three are written. F comes next. | met for E, D and H; F to N open |
+| "complete one module and then move on to the next module" | Each module was finished before the next began. It was walked to its close in several orders, each figure was checked at 1280, 390 and 320 pixels, a script read every reply, and every date and quotation was checked at its source. | met |
+| "always keep looking backwards" | After D, 30 edits went back into the earlier modules. After H, two changes reach every module. The answers of a question now stand in an order drawn from its id: before, the right answer stood first in 156 of 173 questions, and now in 77. A part of a drawing that is focused again after a redraw shows a ring only when the keyboard moved the focus. | met |
+| "the criteria we have for a module and how information is presented" | H is written to the standard of A. Each part opens with a drawing, every question has a hint, agreements come before the proofs that use them, `RESTS` is complete, and the names come after the work, with their sources. The letters a and b keep the hues Module A gives them. P, E and H stay upright, since italic marks only unknowns. No caption repeats the text above it. | met |
+
+#### Length of the written modules
+
+Measured in the reading order from fresh progress, by the method above, without each module's close, except that the words of quotations are counted too. Module F quotes nothing.
+
+| Module | Steps | Prose words | Words per step |
+|---|---|---|---|
+| A | 48 | 2,416 | 50 |
+| B | 27 | 1,087 | 40 |
+| C | 41 | 2,306 | 56 |
+| E | 40 | 2,074 | 52 |
+| D | 45 | 2,464 | 55 |
+| H | 52 | 2,820 | 54 |
+| F | 41 | 2,189 | 53 |
+
+### Module F against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | F, which follows H in the reading order, is written. G comes next. | met for F; G and I to N open |
+| "complete one module and then move on to the next module" | F was walked to its close from fresh progress, and again after A, B, C, E, D and H. Its seven drawings were checked at 1280, 390 and 320 pixels, and a script read every reply and hint. Every date and every attribution was checked at its source: MacTutor for Descartes, Fermat, Brahmagupta and the Nine Chapters; Jeff Miller's pages for Leibniz's word, Widman's signs, Hamilton's vector and Weierstrass's bars; Wikipedia for Menger's booklet. Fermat's date, which no source read gave, is left out. | met |
+| "always keep looking backwards" | The first draft of F had 32 steps and about 73 words a step. Measured against the other modules, it was cut and split to 41 steps at 53. Two changes reach back. The board of Module C now sets the partner's line over the columns it names, and breaks it on a narrow screen, so the boards of its Parts 1 and 6 fit 320 pixels without scrolling. Every drawing is now as wide as its figure to the whole pixel below, which removes a one-pixel scroll from every board on a phone. | met |
+| "the criteria we have for a module and how information is presented" | Each part of F opens with a drawing, every question has a hint, and the agreement 'the line' comes before the proofs that use it. Each definition stands where it is first used: address, places past 0, sum, difference, move, size. `RESTS` names only what each proof uses, so the move between two squares rests on the line alone. No caption repeats the text above it. The drawings use the style's marks: a ring marks a square to reach, and the question mark is kept for hints. | met |
