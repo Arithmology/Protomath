@@ -1,10 +1,10 @@
-# Module I against your words
+### Module I against your words
 
 Each of your 92 turns in the chat is checked below against the page as it now stands, then each message you sent after the first build. Step names refer to the question the reader sees. Parts are numbered as on the page.
 
 Verdicts: **met**; **met, changed** (met in a different way from the chat, for the reason given); **n/a** (no demand on the course); **open** (not done).
 
-## The chat, round one
+#### The chat, round one
 
 | # | You said | Where the module answers it | Verdict |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Verdicts: **met**; **met, changed** (met in a different way from the chat, for t
 | 47 | "the proof that we devised now is only 400 years old, is it?" | Part 4 notes Euclid's lettered lines about 2,300 years ago and Viète's letters in 1591. Part 5 quotes Euclid's proof and notes that the passage is thought to go back to the Pythagoreans. | met (Pythagoreans added in this pass) |
 | 48–49 | "really push the boundary here in how these things are learned" | The reader's assent is part of each proof. Claims used early are owed and later paid. The reader cites each justification, the unchosen number is a line to drag, and the close shows what would fall without each agreement. | met |
 
-## The chat, round two
+#### The chat, round two
 
 | # | You said | Where the module answers it | Verdict |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Verdicts: **met**; **met, changed** (met in a different way from the chat, for t
 | 90 | "all of it is a factor of p" | Part 8. The chat's next question, the next multiple of three after P, is the next step. | met |
 | 91 | "create the whole big thing, including the tree… perfecting the first module. And then once you're done, I can take it in and give you feedback" | The course page has the full tree, and Module I is complete. Your feedback is the step that is still open. | open, yours |
 
-## Your critique of the first build
+#### Your critique of the first build
 
 | You said | Now | Verdict |
 |---|---|---|
@@ -101,7 +101,7 @@ Verdicts: **met**; **met, changed** (met in a different way from the chat, for t
 | "a compassionate human who cares about the other human's ability to appreciate and understand" | Every wrong answer gets a reason, never a verdict alone. Doubts are treated as reasonable ("The doubt is reasonable, though…"). An agreement can be accepted for now. | met |
 | "when it mentions variables like d… a stylized d, and we should use that everywhere" | Every letter for a number in the module's own text is framed and upright: a, b, d, n, N, P, c, p, and Euclid's A, B and C where the text discusses them. The Euclid quotations keep Heath's printed letters. | met |
 
-## Your message on the first step
+#### Your message on the first step
 
 | You said | Now | Verdict |
 |---|---|---|
@@ -111,14 +111,14 @@ Verdicts: **met**; **met, changed** (met in a different way from the chat, for t
 | "everything should have a hint of some sort" | All 54 questions, 7 drawing tasks, 6 agreements and the justification walk have hints. Only the three continue buttons have none, since they ask nothing. | met |
 | "Let's really just get this first step straight, and then we see about what comes next" | The goal you set afterwards asked for the whole of Module I, so every part now follows the rule. You have not reviewed it yet. | open, yours |
 
-## Your message on the introduction
+#### Your message on the introduction
 
 | You said | Now | Verdict |
 |---|---|---|
 | "separate the overall introduction and the first module start, so the first module start starts as a thing of its own" | The course page holds the introduction and the module index. Module I opens on a page of its own. | met |
 | "we have the index for the modules. So far, we only have one module" | The index shows all eight modules and the branches. Module I can be read; the others are outlined. | met |
 
-## Length
+#### Length
 
 Measured the same way for every version: walk every step, then count the words of prose. Drawings, options, buttons and quotations are not counted.
 
@@ -131,7 +131,7 @@ Measured the same way for every version: walk every step, then count the words o
 
 This pass added the even + odd steps and still cut 147 words, about 4%. The whole cut since the original is 43%, and each step now carries half the words it did. The course page went from 250 words to 240.
 
-## Still open
+#### Still open
 
 - Your review of Module I.
 - The original artifact is untouched. Replacing it with this version needs your go-ahead.
