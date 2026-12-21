@@ -1,6 +1,6 @@
 Protomath is a first course in mathematical proof for adults who know arithmetic. It works through definitions, agreements and proofs one question at a time, with dot and line figures the reader moves, on a page set in the Arithmology style.
 
-The course follows a curriculum of fourteen modules, the tech tree in `curriculum/`. Seven are written, in the reading order A, B, C, E, D, H, F:
+The course follows a curriculum of fourteen modules, the tech tree in `curriculum/`. All fourteen are written, in the reading order A, B, C, E, D, H, F, G, I, J, K, L, M, N:
 
 - **Module A, make pairs.** Facts about even and odd numbers, proved from agreements the reader accepts.
 - **Module B, beat a list.** There is no largest whole number, and the primes never run out.
@@ -9,6 +9,13 @@ The course follows a curriculum of fourteen modules, the tech tree in `curriculu
 - **Module D, read a promise.** What ‘every’, ‘some’, ‘not’ and ‘if’ promise, and what it takes to keep or break each kind, as far as sets and functions.
 - **Module H, compare shares.** Shares of a whole written with two counts, found equal, added and taken of one another by cutting the whole into equal pieces; then the chances of a fair draw, and the averages they weight, as far as the average surprise of a draw.
 - **Module F, move on the grid.** An address for every square, counted from an agreed corner; steps past zero to the negative numbers, where subtracting a move is adding its opposite; moves as pairs of changes that can be made from any square; and the shortest walk between two squares.
+- **Module G, test a shortcut.** When one answer stored under each label serves every case with that label; how the answers are then read from the labels, and when a case can be recovered from its own; and how little a machine that counts must remember.
+- **Module I, turn the board.** The quarter turns of a square board, which combine as the remainders of Module C do; matching two collections so that they combine alike; regrouping and the order of two; and the rules of a group, from which striking out follows in every group.
+- **Module J, go on forever.** The messages of each length, counted by doubling; a message for every whole number, though no one length holds them all; lists with a first turn and no last, which can hold every count and every message; and the diagonal row, which no list of endless rows holds.
+- **Module K, read one mark.** The chances of a draw once news has ruled some tickets out, which are the chance of both divided by the chance of the news; the surprise still to come once one mark of a message is known; a label that leaves no surprise to come, and the table it gives, right only for what the draw can give; and what the first mark tells, the fall it makes in the average surprise.
+- **Module L, transform a point.** Moves of the board resized by fractions and turned round by a minus sign; every move made in exactly one way from two arrows, a step to the right and a step up; rules that keep sums and scalar multiples, fixed by where they send the two arrows, so that a quarter turn is a table of four numbers; and when such a rule can be undone: exactly when it sends no move but (0, 0) to (0, 0).
+- **Module M, control the error.** Readings that miss a true value by at most a given amount; a collection of fractions with a least ceiling and no largest member; the side of a square that covers two, which no fraction measures; the agreement that the line has no gaps, so that steps of any size pass every number; lists that come as close as is asked to a number, with every ‘every’ and ‘some’ in its order; and the speed of a falling stone at an instant, the number its average speeds come as close as is asked to.
+- **Module N, compare two signals.** A mark that leaves five of eight tickets, which no whole number of halvings measures; draws repeated, each ticket put back, so that the halvings of many draws can be counted; the surprise of any message as the least ceiling of the fractions, halvings over draws, that pass for it, which is the binary logarithm; bounds from below for the surprise still to come once a mark is known; and what each of two first marks tells about the remainder, which depends on what is asked.
 
 ### Run it
 
