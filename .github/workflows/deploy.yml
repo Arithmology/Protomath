@@ -1,0 +1,42 @@
+name: Deploy Protomath
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency: protomath-production
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: production
+      url: https://protomath.mikkokotila.com
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Install Wrangler
+        run: npm install --global wrangler@4.176.0
+      - name: Deploy to Cloudflare
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: wrangler deploy --message "$GITHUB_SHA"
+      - name: Verify the live course
+        run: |
+          for _ in {1..12}; do
+            if curl -fsS --max-time 10 https://protomath.mikkokotila.com/ | cmp -s index.html -; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "The live course does not match $GITHUB_SHA" >&2
+          exit 1

@@ -29,6 +29,12 @@ It takes its look from the Arithmology style at https://arithmology.mikkokotila.
 
 The reader's progress and appearance settings are saved in the browser, under the address the page was opened from. Keep opening it at http://localhost:8765 to keep the same progress.
 
+### Production
+
+Every push to `main` deploys `index.html` and `favicon.ico` to [protomath.mikkokotila.com](https://protomath.mikkokotila.com/) through GitHub Actions. The workflow checks that the live course matches the commit.
+
+The `production` environment holds the `CLOUDFLARE_ACCOUNT_ID` variable and the `CLOUDFLARE_API_TOKEN` secret. The token can deploy only the `protomath` Worker. Cloudflare manages the custom domain separately.
+
 ### Files
 
 - `index.html`: the whole course. That means the text and figures of every module, the course map, and the appearance drawer that the running head opens.

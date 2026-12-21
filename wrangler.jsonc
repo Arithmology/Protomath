@@ -1,0 +1,12 @@
+{
+  "name": "protomath",
+  "compatibility_date": "2026-12-20",
+  "build": {
+    "command": "grep -Fxq 'const DEV = false;' index.html && mkdir -p dist && cp index.html favicon.ico dist/"
+  },
+  "assets": {
+    "directory": "./dist"
+  },
+  "workers_dev": false,
+  "preview_urls": false
+}
