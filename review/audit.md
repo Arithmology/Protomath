@@ -1,4 +1,6 @@
-### Module I against your words
+### The first module against your words
+
+This section was written when the first module was called Module I. That module is now Modules A and B, and the name Module I now belongs to the module on turns, checked at the end of this file.
 
 Each of your 92 turns in the chat is checked below against the page as it now stands, then each message you sent after the first build. Step names refer to the question the reader sees. Parts are numbered as on the page.
 
@@ -136,3 +138,125 @@ This pass added the even + odd steps and still cut 147 words, about 4%. The whol
 - Your review of Module I.
 - The original artifact is untouched. Replacing it with this version needs your go-ahead.
 - Modules II to VIII exist only as outlines on the course map.
+
+### Modules E, D and H against your words
+
+#### Your message on working module by module
+
+On 20 December 2026: "You can go on and work module by module… complete one module and then move on to the next module… always keep looking backwards so that you satisfy the criteria we have for a module and how information is presented".
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | After C, the reading order goes on with E, D and H, and all three are written. F comes next. | met for E, D and H; F to N open |
+| "complete one module and then move on to the next module" | Each module was finished before the next began. It was walked to its close in several orders, each figure was checked at 1280, 390 and 320 pixels, a script read every reply, and every date and quotation was checked at its source. | met |
+| "always keep looking backwards" | After D, 30 edits went back into the earlier modules. After H, two changes reach every module. The answers of a question now stand in an order drawn from its id: before, the right answer stood first in 156 of 173 questions, and now in 77. A part of a drawing that is focused again after a redraw shows a ring only when the keyboard moved the focus. | met |
+| "the criteria we have for a module and how information is presented" | H is written to the standard of A. Each part opens with a drawing, every question has a hint, agreements come before the proofs that use them, `RESTS` is complete, and the names come after the work, with their sources. The letters a and b keep the hues Module A gives them. P, E and H stay upright, since italic marks only unknowns. No caption repeats the text above it. | met |
+
+#### Length of the written modules
+
+Measured in the reading order from fresh progress, by the method above, without each module's close, except that the words of quotations are counted too. Modules F, G, J, L and N quote nothing, Module I quotes six words of Hamilton's, Module K nine of Shannon's, and Module M thirteen: Dedekind's and Cauchy's in translation, and Berkeley's.
+
+| Module | Steps | Prose words | Words per step |
+|---|---|---|---|
+| A | 48 | 2,416 | 50 |
+| B | 27 | 1,087 | 40 |
+| C | 41 | 2,306 | 56 |
+| E | 40 | 2,074 | 52 |
+| D | 45 | 2,464 | 55 |
+| H | 52 | 2,820 | 54 |
+| F | 41 | 2,189 | 53 |
+| G | 31 | 1,669 | 54 |
+| I | 35 | 1,893 | 54 |
+| J | 31 | 1,555 | 50 |
+| K | 35 | 1,906 | 54 |
+| L | 37 | 2,050 | 55 |
+| M | 44 | 2,458 | 56 |
+| N | 38 | 2,123 | 56 |
+
+### Module F against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | F, which follows H in the reading order, is written. G comes next. | met for F; G and I to N open |
+| "complete one module and then move on to the next module" | F was walked to its close from fresh progress, and again after A, B, C, E, D and H. Its seven drawings were checked at 1280, 390 and 320 pixels, and a script read every reply and hint. Every date and every attribution was checked at its source: MacTutor for Descartes, Fermat, Brahmagupta and the Nine Chapters; Jeff Miller's pages for Leibniz's word, Widman's signs, Hamilton's vector and Weierstrass's bars; Wikipedia for Menger's booklet. Fermat's date, which no source read gave, is left out. | met |
+| "always keep looking backwards" | The first draft of F had 32 steps and about 73 words a step. Measured against the other modules, it was cut and split to 41 steps at 53. Two changes reach back. The board of Module C now sets the partner's line over the columns it names, and breaks it on a narrow screen, so the boards of its Parts 1 and 6 fit 320 pixels without scrolling. Every drawing is now as wide as its figure to the whole pixel below, which removes a one-pixel scroll from every board on a phone. | met |
+| "the criteria we have for a module and how information is presented" | Each part of F opens with a drawing, every question has a hint, and the agreement 'the line' comes before the proofs that use it. Each definition stands where it is first used: address, places past 0, sum, difference, move, size. `RESTS` names only what each proof uses, so the move between two squares rests on the line alone. No caption repeats the text above it. The drawings use the style's marks: a ring marks a square to reach, and the question mark is kept for hints. | met |
+
+### Module G against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | G, which follows F in the reading order, is written. I comes next. | met for G; I to N open |
+| "complete one module and then move on to the next module" | G was walked to its close from fresh progress, and again after A, B, C, E, D, H and F. Its five drawings were checked at 1280, 390 and 320 pixels, and each was also worked by hand, wrong choices first. A script read every reply and hint. Every date and every attribution was checked at its source: Wikipedia for Codd's relational model and normal forms and for Myhill and Nerode; Jeff Miller's pages and Wikipedia for Bourbaki's three words; MacTutor for Kleene. Two claims that no source confirmed are left out: who first said 'finite automaton', and Michie's 'memo function'. | met |
+| "always keep looking backwards" | The first draft of G had 26 steps and 79 words a step. Measured against the other modules, it was cut and split to 31 steps at 54. Modules C and D now end with a button to G. G leans on the earlier modules by name: the remainders and partners of Module C, whose messages of Part 7 were labels of this kind; the converse of Module D, Part 5; and the composition and image of Part 7, whose two functions in a row are the labels and the table. | met |
+| "the criteria we have for a module and how information is presented" | Each part of G opens with a drawing, and every question has a hint. G needs no new agreement: it rests on six granted earlier and proves four results, and `RESTS` names what each proof uses. The two definitions, table and memory, stand where they are first used. Each drawing names its marks once, in its caption or in the text above, never both. The marks are the earlier modules' marks: a dot beside a number for the answer yes, as in Module F, and a ring for a wrong answer. | met |
+
+### Module I against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | I, which follows G in the reading order, is written. J comes next. | met for I; J to N open |
+| "complete one module and then move on to the next module" | I was walked to its close from fresh progress, from the button at the end of Module F, and again after A, B, C, E, D, H, F and G. Its three drawings, used in six steps, were checked at 1280, 390 and 320 pixels, and each was worked by hand, wrong choices first. What each saves came back after a reload. A script read every reply and hint. Every date and every attribution was checked at its source: the Perseus Digital Library for Euclid's definition of the right angle, in Heiberg's Greek and Heath's English; Jeff Miller's pages for Servois's commutative and distributive, Hamilton's associative, Jordan's isomorphic, and the group of Galois and Cayley; MacTutor for Galois's death at twenty and Cayley's table. Euclid's definition is given in paraphrase. | met |
+| "always keep looking backwards" | The first draft of I had 35 steps at 56 words a step. It was cut to 54, in line with F, G and H. Module F now ends with a button to I, and the outline of I on the course map asks its question in the module's words. I leans on the earlier modules by name: the remainders of Module C, Parts 3, 5 and 6, whose table the turns repeat; the composition of Module D, Part 7; the moves along a line of Module F; and the labels of Module G, Part 2, which cannot always be undone. The first section of this file, written when the first module was called Module I, now says so. | met |
+| "the criteria we have for a module and how information is presented" | Each part of I opens with a drawing, and every question has a hint. Its one new agreement, quarter turns, comes before the proofs that use it, and `RESTS` names what each of its five proofs uses. The definition of a group stands where it is first used, after the turns have shown all four of its rules. 'Someone' makes only the flawed proposals: numbers for turns to the right, a matching that swaps two turns, a way of combining expected to allow regrouping, and a rule struck out. An operation left open is written ∗, which the style's formulas draw; they have no star. The drawings use the marks of the earlier modules: the faint places of Module F's board, and lines that join each number to the result it goes into. | met |
+
+### Module J against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | J, which follows I in the reading order, is written. K comes next. | met for J; K to N open |
+| "complete one module and then move on to the next module" | J was walked to its close from fresh progress, from the button at the end of Module D, and again after A, B, C, E, D, H, F, G and I. Its four drawings, used in six steps, were checked at 1280, 390 and 320 pixels, and each was worked by hand, wrong choices first. What each saves came back after a reload. A script read every reply and hint. Every date and every attribution was checked at its source: MacTutor for Leibniz's arithmetic in 0 and 1 and for Cantor's paper of 1874; Jeff Miller's pages for Descartes's exponents; Wikipedia for Elias's codes, which begin at 1, for the founding of set theory in 1874, and for Cantor's rows of m and w in 1891. | met |
+| "always keep looking backwards" | The first draft of J had 28 steps at 57 words a step. It was cut and split to 31 steps at 50. Module D now ends with a button to J. The outline of J on the course map asks its question in the module's words, and dates set theory as its source does. J builds on what the tree gives it, Modules A, B and D. The first draft cut the stream of Part 2 by a result of Module E, which the tree does not ask of J, so the stream is now cut by its own short argument. The proof of Part 1 accepts its two agreements where it uses them, as Modules A to E do, and names the module in which a reader accepted each. | met |
+| "the criteria we have for a module and how information is presented" | Each part of J opens with a drawing, and every question has a hint. J needs no new agreement: it rests on two, smallest member and next number, and `RESTS` names what each of its four proofs uses. 'Someone' makes only the flawed proposals: one length for every message, the two choices of a promise in reversed order, a list of doubles said to hold every count, a list said to hold every endless row, and a row said to be left out of every list. Each notation comes after the work it records: ‘2 to the power n’ after the doubling, ‘a sub n’ after the turns, and ≠ with the diagonal row. The drawings use the earlier marks: message chips as in Module E, lines that join each message to the one it came from, and a ring for a mark that matches where it should differ. | met |
+
+### Module K against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | K, which follows J in the reading order, is written. L comes next. | met for K; L to N open |
+| "complete one module and then move on to the next module" | K was walked to its close from fresh progress, from the button at the end of Module H, and again after A, B, C, E, D, H, F, G, I and J. Its four drawings were checked at 1280, 390 and 320 pixels, and each was worked by hand, wrong choices first where a drawing allows one. What each saves came back after a reload. A script read every reply and hint. Every date and every attribution was checked at its source: Jeff Miller's pages for Peano's ∩ of 1888 and for the bar read ‘given’, which Feller made popular in 1950 and Jeffreys had used before him; Shannon's paper of 1948, Section 12, for the equivocation and its quotation; Wikipedia for Fano's name, mutual information; MacTutor for de Moivre's definition of independence in 1718. | met |
+| "always keep looking backwards" | The first draft of K had 33 steps at nearly 60 words a step. It was cut and split to 35 steps at 54. Modules G and H now end with a button to K, and the outline of K on the course map asks its question in the module's words. K leans on the earlier modules by name: the shares of Module H, Parts 2 and 4, its average of Part 6 and its average surprise of Part 7; the new messages of Module E; the converse of Module D, Part 5; and the labels and tables of Module G, Part 1. Two changes reach back. Every hint names a button as its label reads, and every quotation, in hints and captions too, takes the single marks that the prose uses everywhere else: ten places in Modules E, F, I and J. The drawing of Module H, Part 7, counts its blocks in words, as K's does. | met |
+| "the criteria we have for a module and how information is presented" | Each part of K opens with a drawing, and every question has a hint. K needs no new agreement: it rests on six granted earlier, shows fair draw and rearranging again where its proofs use them, and names the module in which a reader accepted each. `RESTS` names what each of its four proofs uses. The two definitions, chance given news and surprise still to come, stand where they are first used. 'Someone' makes only the flawed proposals: a chance kept from before the news, a fault read from the rate of the alarm, a rule read from a record of draws, and a mark said to tell a bit because it could have been either. Each notation comes after the work it records: ∩ after the tickets in both, the bar after the division, and H with the bar after the average still to come. The drawings use the earlier marks: empty parts for the tickets ruled out, like the faint places of Module F, faint lines and numbers for what the bag cannot give, and an empty block for the bit that the first mark told. | met |
+
+### Module L against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | L, which follows K in the reading order, is written. M comes next. | met for L; M and N open |
+| "complete one module and then move on to the next module" | L was walked to its close from fresh progress, from the button at the end of Module I, and again after A, B, C, E, D, H, F, G, I, J and K. Its six drawings, used in eight steps, were checked at 1280, 390 and 320 pixels, and each was worked by hand, wrong choices first. What each saves came back after a reload. A script read every reply and hint. Every date and every attribution was checked at its source: Jeff Miller's pages for Sylvester's linear combination of 1854, Boole's linear transformation of 1843, the basis of Frobenius and Stickelberger of 1879, Sylvester's matrix of 1850, Pontryagin's kernel of 1931 and Bourbaki's ⇔ of 1954, and for the letters ℚ and ℤ, which the page says only appear to be Bourbaki's, as its source does; MacTutor for Cayley's memoir of 1858; Wikipedia for Peano's definition of 1888. | met |
+| "always keep looking backwards" | The first draft of L had 37 steps at 61 words a step. It was cut to 55. Module H now ends with a button to L, as Modules G and I already did, and what Modules F, G and I say of L now matches what it does: it resizes and turns moves, where they spoke of points. The outline of L on the course map asks its question in the module's words. L leans on the earlier modules by name: the moves of Module F, Parts 2 and 3, and their undoing; the common denominators of Module H, Part 3; the functions of Module D, Part 6, and its double arrow; the pointer and the turns of Module I, Parts 1 and 2; and the labels of Module G, Part 2, which cannot always be undone. In L's formulas a slashed fraction stands as one symbol, so that a comma or a minus sign sits against it as against a whole number. | met |
+| "the criteria we have for a module and how information is presented" | Each part of L opens with a drawing, and every question has a hint. Its three agreements, cutting, the line and quarter turns, come before the proofs that use them, and each names the module in which a reader accepted it. `RESTS` names what each of its seven proofs uses. The measurement of Part 5 is never said to keep scalar multiples, which would need a product of fractions that the course has not proved; that it cannot be undone is shown from its readings alone. The three definitions, a share of a move, keeping sums and multiples, and the table of a rule, stand where they are first used. 'Someone' makes only the flawed proposals: a move said to have no half, two arrows along one line, a rule that adds a step, a table written in rows, and a rule back from a reading. Each name comes after the work it names: rational number, scalar and ℚ after the resizing, basis after the two arrows, linear map after the promises, matrix after the table, and kernel and ⇔ after the lost moves. No caption repeats the text above it. The drawings use the earlier marks: Module F's board with its ringed square (0, 0), a faint arrow for the move as it began, and dots for the squares that share a reading. | met |
+
+### Module M against your words
+
+The same message, for the next module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | M, which follows L in the reading order, is written. N comes next. | met for M; N open |
+| "complete one module and then move on to the next module" | M was walked to its close from fresh progress, from the buttons at the end of Modules J and L, and again after A, B, C, E, D, H, F, G, I, J, K and L. Its eight drawings, one in each of eight steps, were checked at 1280, 390 and 320 pixels, and each was worked by hand, wrong choices first. What each saves came back after a reload. A script read every reply and hint. Every date and every attribution was checked at its source: Jeff Miller's pages for Harriot's < and > of 1631, Bouguer's ≤ of 1734, Rudolff's √ of 1525, L'Huilier's lim. of 1786, Leathem's arrow of 1905, Stolz's naming of the property of Archimedes in 1883 and Lagrange's word derivative; a Warwick introduction to Bolzano's paper of 1817; the Meno in Lamb's translation and the Prior Analytics in Jenkinson's; Heath's Archimedes; Dedekind's essay of 1872; Cauchy's Cours d'analyse of 1821 and Résumé of 1823; Galileo's Two New Sciences of 1638; Joyce's Euclid; and MacTutor for Newton, Leibniz and Berkeley. Lagrange's word dates from 1772 and his primes from 1770, so the page gives no year for them. Who first wrote sup is left unsaid, since no source settled it. | met |
+| "always keep looking backwards" | The first draft of M had 44 steps at 61 words a step. It was cut to 56. Modules J and L now end with a button to M, and what they say of M matches what it does. The outline of M on the course map asks its question in the module's words. M leans on the earlier modules by name: the size of a move of Module F; the fractions of Module L, Part 1, cut into equal pieces; the equal fractions of Module H, Part 2, and its taking of 0, which cannot be undone; the even and odd numbers of Module A; the order of the choices in Module D, Part 3; and the list of Module J, Part 3. In the formulas of every module, a group that begins with ∀ or ∃ now stands a little apart from the group before it, and lim and sup stand apart from what follows them, as the names of operations do. | met |
+| "the criteria we have for a module and how information is presented" | Each part of M opens with a drawing, and every question has a hint. Its three agreements, the smallest member, the numbers of the line and no gaps, come before the proofs that use them, and the first names Module B, where a reader accepted it. `RESTS` names what each of its eight proofs uses. The miss of a reading, a ceiling, coming as close as is asked and the speed at an instant are defined where they are first used. 'Someone' makes only the flawed proposals: a rule that forgets the size of a miss, a largest member for every collection with a ceiling, a step that never passes some place, and a speed found from the move 0 itself. Each name comes after the work it names: error, closed interval and ≤ after the misses; upper bound, supremum and maximum after the ceilings; irrational, square root and ℝ after the tilted square; completeness, the Archimedean property and infinitesimal after the steps; converge, limit, lim and → after the band; difference quotient after the fall; and derivative and differential calculus after the speed at an instant. No caption repeats the text above it. The drawings use the earlier marks: dots for what is allowed and rings for what is not, faint entries before the turn that is tested, and Module F's moves above a line. | met |
+
+### Module N against your words
+
+The same message, for the last module in the reading order.
+
+| You said | Now | Verdict |
+|---|---|---|
+| "work module by module" | N, which follows M in the reading order, is written, and with it every module of the curriculum. | met; no module open |
+| "complete one module and then move on to the next module" | N was walked to its close from fresh progress, from the buttons at the end of Modules K and M, and in one walk of the whole course in the reading order from fresh progress, which reached the close of every module with no error in the console. Its five drawings, two of them new, were checked at 1280, 390 and 320 pixels, and each new one was worked by hand, wrong choices first. What each saves came back after a reload. A script read every reply and hint. Every date and every attribution was checked at its source: MacTutor and the title page of Ars Conjectandi of 1713 for Jacob Bernoulli; Pascal's letter to Fermat of 1654, in the Œuvres de Fermat and in English, for the point of the Chevalier de Méré that Pascal passed on; the title pages of Napier's Mirifici of 1614 and Euler's Tentamen of 1739, Chapter VII; Shannon's paper of 1948, Theorem 2 and Appendix 2; and Quinlan's ‘Induction of Decision Trees’ of 1986. Who first said 'sampling with replacement' is left unsaid, since no source settled it. | met |
+| "always keep looking backwards" | The first draft of N had 38 steps at 59 words a step. It was cut to 56. Modules K and M now end with a button to N, and what Modules E, H, K and M say of N matches what it does. Module E had promised tickets more likely to be drawn than others, which N never needs, since its chances are shares of equally likely tickets. Modules K and M said that N 'measures surprise exactly when' halving cannot reach it, which in this course reads as 'if and only if'; they now say 'exactly, even when'. The outline of N on the course map asks its question in the module's words, and the front page says that every module is available. N leans on the earlier modules by name: the message of Module C and its first mark; the bag of Module E, Part 2, its halvings and its binary logarithm; the shares, chances and entropy of Module H; the messages of Module J, Part 1, counted by doubling; the surprise still to come and the mutual information of Module K; and the ceilings and the line with no gaps of Module M. One fault was found by the walk of the whole course and mended before it reached the repository: N's first drawing had taken the name of the drawing of pairs in Module A, which left that drawing blank in Modules A and B. It has a name of its own now, and a check finds no drawing defined twice. | met |
+| "the criteria we have for a module and how information is presented" | Each part of N opens with a drawing, and every question has a hint. Its four agreements, fair draw, drawing again, the numbers of the line and no gaps, come before the proofs that use them, and each but the new one, drawing again, names the module in which a reader accepted it. `RESTS` names what each of its six proofs uses. The two definitions, a fraction that passes and the surprise of a message, stand where they are first used, and the second says that a surprise still to come is measured in the same way, as Part 4 needs. 'Someone' makes only the flawed proposals: a surprise measured by the share of tickets ruled out, and a first mark said to be the better one whatever is asked. Each name comes after the work it names: Bernoulli trial after the uneven mark; sampling with replacement and power after the repeated draws; binary logarithm after the passing fractions; lower bound after the bounds; and information gain and decision tree after the two first marks. N is the first module with numbers of five digits, and writes them with commas, as 78,125, in the prose and the formulas alike. Its letters keep the colours of Module A: a for halvings and b for draws. No caption repeats the text above it. The drawings use the earlier marks: Module E's bag and its messages, receding parts for the pairs ruled out, and dots for the fractions that pass and rings for those that do not, as in Module M. | met |
