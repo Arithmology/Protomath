@@ -74,7 +74,9 @@ Contributions are welcome. A place where the reasoning lost you is the most usef
 
 ## License
 
-No license has been granted yet. You can read the source here. To reuse or redistribute it, [ask the maintainer](https://mikkokotila.com/contact/).
+[MIT License](LICENSE) © 2026 Mikko Kotila.
+
+The typefaces embedded in the [curriculum map](curriculum/math-tech-tree.html) keep their own SIL Open Font License.
 
 ## Citation
 
@@ -85,6 +87,7 @@ Kotila, M. (2026). Protomath [Computer software]. https://github.com/Porismo/Pro
 ```bibtex
 @software{Kotila_Protomath_2026,
   author = {Kotila, Mikko},
+  license = {MIT},
   month = dec,
   title = {{Protomath}},
   url = {https://github.com/Porismo/Protomath},
