@@ -30,7 +30,7 @@ These are the rules for working on Protomath. The whole course is `index.html`. 
 
 ### The style
 
-The look is the Arithmology style, https://arithmology.mikkokotila.com/style/, whose source is the repository Arithmology/website. The page links its stylesheet and scripts rather than copying them. Where the style has a rule, it wins over this file; read its four pages (colour, type, equations, spacing) before any change to the look.
+The look is the Porismo style, https://porismo.mikkokotila.com/style/, whose source is the repository Porismo/website. The page links its stylesheet and scripts rather than copying them. Where the style has a rule, it wins over this file; read its four pages (colour, type, equations, spacing) before any change to the look.
 
 - **One size.** Everything is set at the reading size, `--read`. What matters less is never made smaller: it recedes through the tones focus, near, far and faint. Focus carries what is read, near what is read in passing, far a label, a value or a single word. Faint carries no words, so a button that cannot be pressed keeps its words at far and loses its line.
 - **Weight and slope.** Noto Sans at 400. A term is set in 500 only where it is defined (`dfn`, `dt`, an agreement's name in its block). Italic marks an unknown and nothing else; titles are upright.
@@ -68,6 +68,6 @@ The look is the Arithmology style, https://arithmology.mikkokotila.com/style/, w
 ### The artifact
 
 - Set `const DEV = false;` before updating the artifact.
-- An artifact cannot load the style from arithmology.mikkokotila.com: ship its files with the page.
+- An artifact cannot load the style from porismo.mikkokotila.com: ship its files with the page.
 - Say the artifact was created or updated, not "published".
 - Never press "begin", or approve a storage prompt, on the hosted artifact: that writes the author's real progress.

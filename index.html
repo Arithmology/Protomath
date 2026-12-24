@@ -3,12 +3,12 @@
 <meta name="claude:search" content="A first course in mathematical proof for adults who know arithmetic: definitions, agreements and proofs, worked through one question at a time. Module A proves facts about even and odd numbers, Module B that there is no largest number and that the primes never run out, Module C finds the shortest message for a game about sums, by way of remainders and Gauss’s congruences, Module D reads what ‘every’, ‘some’, ‘not’ and ‘if’ promise, as far as sets and functions, Module E measures the surprise of a message when the number is drawn by chance, by halving questions and messages of different lengths, Module H measures shares of a whole, as fractions, chances and averages, as far as the average surprise of a draw, Module F gives the squares of a board addresses, counts past zero and finds the shortest walk between two squares, Module G tests shortcuts, asking when one answer stored under each label serves every case and how little a machine must remember, Module I turns a square board and finds that its turns combine as remainders do, Module J lists endless collections and finds one that no list can hold, Module K measures what news does to the chances of a draw and how much one mark of a message tells, Module L resizes and turns the moves of the board and writes the rules that do so as tables of numbers, Module M makes exact what it means for measurements to come as close as is asked to a true value, as far as the speed of a falling stone at a single instant, and Module N measures surprise exactly, even when a message leaves a number of tickets that halving cannot reach, and compares what two first marks tell about a draw. The reader answers short questions and moves dot figures on a page set like a printed book, with a map of a fourteen-module course. Also an introduction to proofs, logic, fractions, chance, conditional probability, negative numbers, coordinates, vectors and matrices, real numbers, limits and derivatives, automata, groups and infinite sets, a number theory primer and information theory, as far as entropy and mutual information.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-1.008%20-1.262%202.016%202.016%22%3E%3Cstyle%3Epath{stroke:%233b3b3b}@media(prefers-color-scheme:dark){path{stroke:%23e2e2e2}}%3C/style%3E%3Cpath%20d=%22M0.00000%20-1.00000C0.00000%20-1.00000%20-0.00028%20-0.95820%20-0.01375%20-0.88181C-0.02722%20-0.80542%20-0.05430%20-0.69483%20-0.10026%20-0.56858C-0.14621%20-0.44233%20-0.21110%20-0.30102%20-0.28868%20-0.16667C-0.36625%20-0.03231%20-0.45617%200.09454%20-0.54253%200.19747C-0.62889%200.30039%20-0.71112%200.37914%20-0.77055%200.42900C-0.82997%200.47886%20-0.86603%200.50000%20-0.86603%200.50000C-0.86603%200.50000%20-0.82969%200.47934%20-0.75679%200.45281C-0.68390%200.42628%20-0.57459%200.39444%20-0.44228%200.37111C-0.30996%200.34778%20-0.15514%200.33333%20-0.00000%200.33333C0.15514%200.33333%200.30996%200.34778%200.44228%200.37111C0.57459%200.39444%200.68390%200.42628%200.75679%200.45281C0.82969%200.47934%200.86603%200.50000%200.86603%200.50000C0.86603%200.50000%200.82997%200.47886%200.77055%200.42900C0.71112%200.37914%200.62889%200.30039%200.54253%200.19747C0.45617%200.09454%200.36625%20-0.03231%200.28868%20-0.16667C0.21110%20-0.30102%200.14621%20-0.44233%200.10026%20-0.56858C0.05430%20-0.69483%200.02722%20-0.80542%200.01375%20-0.88181C0.00028%20-0.95820%200.00000%20-1.00000%200.00000%20-1.00000Z%22%20fill=%22none%22%20stroke-width=%220.1641%22%20stroke-linejoin=%22round%22/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://arithmology.mikkokotila.com/style/arithmology.css">
-<script src="https://arithmology.mikkokotila.com/style/eq.js" defer></script>
-<script src="https://arithmology.mikkokotila.com/style/rhythm.js" defer></script>
-<script src="https://arithmology.mikkokotila.com/style/forms.js" defer></script>
+<link rel="stylesheet" href="https://porismo.mikkokotila.com/style/porismo.css">
+<script src="https://porismo.mikkokotila.com/style/eq.js" defer></script>
+<script src="https://porismo.mikkokotila.com/style/rhythm.js" defer></script>
+<script src="https://porismo.mikkokotila.com/style/forms.js" defer></script>
 <style>
-/* layout, type, color and space. The page is set in the Arithmology style, whose sheet comes first: it holds the
+/* layout, type, color and space. The page is set in the Porismo style, whose sheet comes first: it holds the
    grounds and tones, the one reading size, the line, and every space, all of them whole lines. What follows is the
    course's own part: its columns, its parts, and what each part of the page is set in, each a setting of its own. */
 :root{
@@ -17,7 +17,7 @@
   /* space, in lines */
   --sec:3;--part:7;--end:7;
   /* faces and weights */
-  --face:"Noto Sans",system-ui,sans-serif;--mono:JuliaMono,ui-monospace,Menlo,monospace;--math-face:"Arithmology Letters","Noto Sans Math",math;
+  --face:"Noto Sans",system-ui,sans-serif;--mono:JuliaMono,ui-monospace,Menlo,monospace;--math-face:"Porismo Letters","Noto Sans Math",math;
   --wt:400;--wt-term:500;
   /* what each part of the page is set in */
   --text:var(--focus);--lab:var(--far);--head:var(--focus);--note:var(--near);--cap:var(--near);
@@ -517,7 +517,7 @@ html.ds-open body{padding-bottom:min(60vh,560px)}
     sans: [['Noto Sans', '', '"Noto Sans",system-ui,sans-serif'], ['Inter', 'wght@400;500'], ['IBM Plex Sans', 'wght@400;500'], ['Source Sans 3', 'wght@400;500'],
       ['Public Sans', 'wght@400;500'], ['system-ui', '', 'system-ui,sans-serif']],
     mono: [['JuliaMono', '', 'JuliaMono,ui-monospace,Menlo,monospace'], ['IBM Plex Mono', 'wght@400;500'], ['JetBrains Mono', 'wght@400;500'], ['ui-monospace', '', 'ui-monospace,Menlo,monospace']],
-    math: [['Arithmology Letters', '', '"Arithmology Letters","Noto Sans Math",math'], ['Noto Sans Math', '', '"Noto Sans Math",math']]
+    math: [['Porismo Letters', '', '"Porismo Letters","Noto Sans Math",math'], ['Noto Sans Math', '', '"Noto Sans Math",math']]
   };
   var BACK = { sans: 'system-ui,sans-serif', mono: 'ui-monospace,Menlo,monospace', math: 'math' }, BY = {}, loaded = {};
   Object.keys(FONTS).forEach(function (k) { FONTS[k].forEach(function (f) { f[1] = f[1] || ''; f[3] = f[2] || ('"' + f[0] + '",' + BACK[k]); BY[f[0]] = f; }); });

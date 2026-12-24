@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Protomath in your research, please cite it."
+type: software
+title: Protomath
+authors:
+  - family-names: Kotila
+    given-names: Mikko
+date-released: 2026-12-21
+repository-code: "https://github.com/Porismo/Protomath"
