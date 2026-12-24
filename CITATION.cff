@@ -6,4 +6,5 @@ authors:
   - family-names: Kotila
     given-names: Mikko
 date-released: 2026-12-21
+license: MIT
 repository-code: "https://github.com/Porismo/Protomath"

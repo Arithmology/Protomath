@@ -8,6 +8,7 @@ What changed, newest first. Dates are those of the merge.
 
 ### 2026-12-24
 
+- The project is available under the [MIT License](LICENSE).
 - The project now lives at [github.com/Porismo/Protomath](https://github.com/Porismo/Protomath). GitHub redirects the old address.
 - The README, the documentation and this changelog follow the structure shared by every Porismo project.
 - The page takes its style from [porismo.mikkokotila.com](https://porismo.mikkokotila.com/style/), the style's new address.
